@@ -3,7 +3,9 @@
 **Projekttitel:** Entwicklung einer mobilen Finanzverwaltungs-App
 
 **Projektleiter:** Max Mustermann I
+
 **Projektauftraggeber:** Max Mustermann II
+
 **Projektbeteiligte:** Max Mustermann III
 
 **Projektstart:** 01. Juli 2024
