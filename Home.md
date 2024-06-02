@@ -1,1 +1,1 @@
-k
+Willkommen auf unserer Projektmanagementsoftware GitHub. Wir nutzen GitHub, um unser Pilotprojekt effizient zu organisieren, zu verfolgen und zusammenzuarbeiten, und zeigen Ihnen dabei die umfangreichen Möglichkeiten dieser leistungsstarken Plattform im Projektmanagement.
