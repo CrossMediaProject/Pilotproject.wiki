@@ -55,8 +55,10 @@
 **Personalaufwand:** 4 Entwickler, 2 Designer, 2 Tester |
 **Technologie:** Entwicklungssoftware, Testgeräte, Server
 
+***
 
-## **Projektteammitglieder (ohne PL)**
+
+**Projektteammitglieder (ohne PL)**
 
 Max Mustermann IIII
 
