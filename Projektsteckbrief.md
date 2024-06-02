@@ -2,7 +2,7 @@
 
 **Projekttitel:** Entwicklung einer mobilen Finanzverwaltungs-App
 
-**Projektleiter:** Max Mustermann I
+**Projektleiter:** Max Mustermann I### 
 **Projektauftraggeber:** Max Mustermann II
 **Projektbeteiligte:** Max Mustermann III
 
@@ -21,7 +21,7 @@
 
 **Risiken**
 
-**1. Technische Herausforderungen:** Unvorhergesehene technische Probleme könnten zu Verzögerungen führen
+**1. Technische Herausforderungen:** Unvorhergesehene technische Probleme könnten zu Verzögerungen führen### 
 **2. Budgetüberschreitung:** Unvorhergesehene Kosten könnten das Budget überschreiten
 **3. Marktanalyse:** Die App könnte auf dem Markt nicht gut angenommen werden
 **4. Rechtliche Anforderungen:** Einhaltung von Datenschutzbestimmungen und rechtlichen Vorgaben
